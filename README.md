@@ -11,7 +11,7 @@ Curated, zero-bloat list of working public proxies (IP:PORT). Checked and update
 ## Usage
 
 ``` bash
-curl -s https://githubusercontent.com -o proxies.txt
+curl -s https://github.com/mohamedtechturf/live-proxy-list -o proxies.txt
 ```
 Use code with caution.
 
