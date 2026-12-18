@@ -4,9 +4,9 @@ Curated, zero-bloat list of working public proxies (IP:PORT). Checked and update
 
 ## Files
 
-• http.txt — HTTP/HTTPS proxies
-• socks4.txt — SOCKS4 proxies
-• socks5.txt — SOCKS5 proxies
+- http.txt — HTTP/HTTPS proxies
+- socks4.txt — SOCKS4 proxies
+- socks5.txt — SOCKS5 proxies
 
 ## Usage
 
