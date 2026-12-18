@@ -17,7 +17,7 @@ Use code with caution.
 
 ## Make your own list
 
-[click here to make proxy list](https://github.com/mohamedtechturf/Proximeter)
+[click here to make proxy list using Proximeter](https://github.com/mohamedtechturf/Proximeter)
 
 ## Disclaimer
 
