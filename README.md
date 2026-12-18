@@ -15,6 +15,10 @@ curl -s https://github.com/mohamedtechturf/live-proxy-list -o proxies.txt
 ```
 Use code with caution.
 
+## Make your own list
+
+[click here to make proxy list](https://github.com/mohamedtechturf/Proximeter)
+
 ## Disclaimer
 
 Collected from public sources for testing, research, and authorized network auditing only. Provided "as-is" under the MIT License—do not send sensitive data through public proxies.
